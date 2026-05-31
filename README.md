@@ -49,3 +49,12 @@ python get_devices.py
 - Python Scripting
 - Device Monitoring
 - NetDevOps Concepts
+## Screenshots
+
+### Device Inventory
+
+![Device Inventory](screenshots/device_inventory.png)
+
+### Switch Port Monitoring
+
+![Switch Ports](screenshots/switch_ports.png)
