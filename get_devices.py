@@ -7,9 +7,9 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 # -----------------------------
 # Catalyst Center Credentials
 # -----------------------------
-CATALYST_IP = "10.10.20.185"
-USERNAME = "administrator"
-PASSWORD = "Cisco1234!"
+CATALYST_IP = input("Enter Catalyst Center IP: ")
+USERNAME = input("Enter Username: ")
+PASSWORD = input("Enter Password: ")
 
 # -----------------------------
 # Step 1: Get Auth Token
